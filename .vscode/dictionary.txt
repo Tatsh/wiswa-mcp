@@ -109,7 +109,6 @@ snapcraft
 soupsieve
 sphinxcontrib
 statusline
-stopall
 syft
 tatsh
 testpaths
